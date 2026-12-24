@@ -1,0 +1,12 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "Sy Aryeh 2026",
+  "description": {
+    "": "Selects and counts the constraints on the selected sketch point or curve."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "version": "1.0.0",
+  "iconFilename":	"FusionScriptIcon.svg"
+}

@@ -1,0 +1,17 @@
+# Ignore everything at the root
+/*
+
+# Include selected folders and README.md
+!/Scripts/
+!/AddIns/
+!/CustomIcons/
+!/.gitignore
+!/README.md
+
+# Exclude specific add-ins
+/Addins/SnapEDA/
+
+# Ignore generated and system files
+.DS_Store
+__pycache__/
+*.pyc

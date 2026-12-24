@@ -1,0 +1,11 @@
+{
+	"autodeskProduct":	"Fusion",
+	"author":	"Sy Aryeh 2026",
+	"description":	{
+		"":	"Automates the creation of mesh sections sketches using guided dialong steps"
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"FusionScriptIcon.svg"
+}

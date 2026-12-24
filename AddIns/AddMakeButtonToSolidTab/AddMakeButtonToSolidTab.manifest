@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "",
+  "author": "Sy Aryeh 2026",
+  "description": {
+    "": "Adds the MAKE command button to the Solid tab Create panel on startup."
+  },
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  	"iconFilename":	"FusionScriptIcon.svg"
+}

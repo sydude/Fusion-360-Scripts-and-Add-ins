@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Sy Aryeh 2026",
+	"description":	{
+		"":	"outputs panel ID's to assist in modification of panels"
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"FusionScriptIcon.svg"
+}

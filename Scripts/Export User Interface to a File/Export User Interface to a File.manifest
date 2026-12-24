@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Autodesk",
+	"description":	{
+		"":	"Writes the CURRENT Fusion 360 user interface structure to a file"
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"FusionScriptIcon.svg"
+}

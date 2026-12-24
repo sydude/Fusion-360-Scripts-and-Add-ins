@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Sy Aryeh 2026",
+	"description":	{
+		"":	"Exports all Sketches in the design to a CSV file"
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"FusionScriptIcon.svg"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Fusion Scripts and Add-ins</title>
+  <defs>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffcc66"/>
+      <stop offset=".32" stop-color="#ff9d20"/>
+      <stop offset=".66" stop-color="#e86a08"/>
+      <stop offset="1" stop-color="#ad3e00"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffe09a"/>
+      <stop offset=".42" stop-color="#ffb943"/>
+      <stop offset="1" stop-color="#e46b07"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#ba4600"/>
+      <stop offset=".45" stop-color="#f38613"/>
+      <stop offset="1" stop-color="#ffbf52"/>
+    </linearGradient>
+    <linearGradient id="terminal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#34424e"/>
+      <stop offset="1" stop-color="#15212b"/>
+    </linearGradient>
+  </defs>
+  <!-- Sculpted vintage Fusion-inspired ribbon F -->
+  <path fill="url(#ribbon)" d="M3 8.8C3 3.5 7.2 1 13.7 1h13.5c-.4 4.2-2.8 7.5-7.4 8.4l-6.5 1.2c-1.1.2-1.6.8-1.7 2v.9h9.1c-.5 4.3-3.2 6.4-7.7 6.9l-1.5.2v3.7c0 3.6-3.2 6.3-8.4 6.9z"/>
+  <path fill="url(#upper)" d="M3 8.8C3 3.5 7.2 1 13.7 1h13.5c-.4 4.2-2.8 7.5-7.4 8.4l-6.5 1.2c-1.1.2-1.6.8-1.7 2v.9H8.5C5.9 13.5 3 11.4 3 8.8z"/>
+  <path fill="#e46608" d="M3 17.4c.6-2.7 3.4-3.9 7.5-3.9h10.2c-.5 4.3-3.2 6.4-7.7 6.9l-1.5.2v3.7c0 3.6-3.2 6.3-8.4 6.9z"/>
+  <path fill="url(#fold)" d="M3 17.4c.6-2.7 3.4-3.9 7.5-3.9h10.2c-.5 4.3-3.2 6.4-7.7 6.9l-1.5.2c-4.3.8-7.7 3.5-8.4 7.8z"/>
+  <path fill="#ffdb88" opacity=".85" d="M3.8 7.4C4.6 3.5 8.3 1.6 13.7 1.6h12.6l-.3 1H13.7C9.4 2.6 6.1 4.2 3.8 7.4z"/>
+  <!-- Integrated script badge -->
+  <rect x="14.1" y="19.1" width="17.4" height="12.4" rx="2.9" fill="#f8f9fa"/>
+  <rect x="14.9" y="19.9" width="15.8" height="10.8" rx="2.2" fill="url(#terminal)"/>
+  <path d="m20.1 22.9-2.8 2.4 2.8 2.4m5.4-4.8 2.8 2.4-2.8 2.4" fill="none" stroke="#f6f9fa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m23.7 22.1-2 6.4" fill="none" stroke="#ffb13c" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+    "autodeskProduct": "Fusion",	
+    "type": "addin",
+    "author": "Sy Aryeh 2026",
+    "description": {"": "Personal script launchers in the Design SOLID and SKETCH tabs."},
+    "version": "1.2.0",
+    "runOnStartup": true,
+    "supportedOS": "mac",
+    "editEnabled": true,
+    "iconFilename":	"FusionScriptIcon.svg"
+}

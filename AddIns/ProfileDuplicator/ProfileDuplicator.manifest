@@ -1,0 +1,11 @@
+{
+  "autodeskProduct":"Fusion360",
+  "type":"addin",
+  "author":"Sy Aryeh 2026",
+  "description":{
+    "": "Duplicate sketch profiles"
+  },
+  "supportedOS":"mac|windows",
+  "productType":["DesignProductType"],
+  "iconFilename":	"FusionScriptIcon.svg"
+}

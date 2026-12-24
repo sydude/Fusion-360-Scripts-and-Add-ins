@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Sy Aryeh 2026",
+	"description":	{
+		"":	"Purges stale panels and controls that may remain active after deletion"
+	},
+	"version":	"",
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"FusionScriptIcon.svg"
+}
